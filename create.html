@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Attire Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1> Welcome to Attire Analyzer</h1>
+
+  <label for="bodyType">Select your body type:</label><br>
+  <select id="bodyType">
+    <option value="">-- Choose One --</option>
+    <option value="slim">Slim</option>
+    <option value="athletic">Athletic</option>
+    <option value="curvy">Curvy</option>
+    <option value="petite">Petite</option>
+    <option value="tall">Tall</option>
+  </select>
+  <br>
+  <button onclick="getSuggestion()">Get Suggestion</button>
+
+  <div id="result"></div>
+
+  <script src="logic.js"></script>
+</body>
+</html>
